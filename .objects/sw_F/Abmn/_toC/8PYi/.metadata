@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Provincia",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "8PYiPGD0CUSDKlE7U1aezg",
+  "Reference": "Z8nzFBWmb0S1Y8XloZAPEg/8PYiPGD0CUSDKlE7U1aezg",
+  "ParentRef": "Z8nzFBWmb0S1Y8XloZAPEg/_toC3fe4kEaI3MfvRssjrw",
+  "Created": "2025-08-13T16:58:43.7305148Z",
+  "Updated": "2025-08-13T16:58:43.7305148Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

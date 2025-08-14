@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome: :: Guía Telefónica CNT EP ::",
+  "Type": "Screen",
+  "Id": "_toC3fe4kEaI3MfvRssjrw",
+  "Reference": "Z8nzFBWmb0S1Y8XloZAPEg/_toC3fe4kEaI3MfvRssjrw",
+  "ParentRef": "Z8nzFBWmb0S1Y8XloZAPEg/AbmnruXO60WxckNaNpNcyA",
+  "Created": "2025-08-13T16:58:43.5673427Z",
+  "Updated": "2025-08-13T16:58:43.5673427Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

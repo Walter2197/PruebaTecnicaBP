@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="CFuh_6P52kau328kIzH1zA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="micnt.com.ec/cntapp/guia104/php/guia_cntat.php" CVScreenId="86010be8-4516-4d97-82b7-f5faddab24fe" CvElementArea="650, 648, 68, 37" CvTextArea="663, 660, 42, 13" CvTextArgument="Enviar" CvType="Button" DesignTimeRectangle="651, 650, 65, 34" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;webctrl idx='2' tag='TABLE' /&gt;&lt;webctrl tableRow='3' tag='BUTTON' /&gt;" Guid="94fa6fb5-0522-45b8-9e85-5d946ce109f0" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAEUAAAAmCAYAAACS7VbdAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHFSURBVGhD7ZqxbsIwEIajvkL3PkKlvlFfoFIlnqJbh25FTJX6FFFnupeBkSFbAwwMEUJX/+FsnOPSBikFZO6X/sE52+T/sJPByci0J4OiqAHla/ZN9y8fdPf4TrcPb8kbOZEXuWMFKCig0/XTJ129zigbFckbOZEXuWMwAQqIoYM2OHUjN/J7BSigdSkrRBq5kd8rQMEe0wZcipHfy6CwDYpig6LYoCg2KIoNimKDorhHKCua8Ph9bSgfa2MO8LiieR/zdHDPUI5z0//tI0PhPsWafwla07CuLSmviObFsjFmuOBrcqXU7ViiVlWUu7G1FqvGnH/5BFCc3A0P6vYWhL/pQbGJar4/zxlDYSCTqe/H8/ixXJeAu7pnKC0KQbd9dmEEiDg42lO3otpqwr/Oc6BPslJaoYgtFLYOampQ8UekCSVui/kaQXcwPLSEV4qzD4SHsXYd88fbip02FP/QhOK3hoQS3lq+7XSeUNq1XeZdoPA10U8GxfMmCONrMFw/Hyjp2KAoNiiKDYpig6LYoCg2KIoNimIVih2bKsemdsCuHLDbpxjKpxgQCiCGTthjqRs5kTcGAmVlWZK56ezmmcgcm+gHya5xwU/JgZsAAAAASUVORK5CYII=" ScopeSelectorArgument="&lt;html app='chrome.exe' title=':: Guía Telefónica CNT EP ::' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="c12db9b70fc2ef94c6c95de2b72a8e1b.png" xmlns="">0gahSng7bU0i6ds4cWM0EoA</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

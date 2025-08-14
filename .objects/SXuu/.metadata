@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome  Guía Telefónica CNT EP ",
+  "Type": "App",
+  "Id": "SXuujj8JEkuYrBoRABdxog",
+  "Reference": "Z8nzFBWmb0S1Y8XloZAPEg/SXuujj8JEkuYrBoRABdxog",
+  "Created": "2025-08-13T22:00:41.8043027Z",
+  "Updated": "2025-08-13T22:00:41.8043027Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Número Telefónico",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "WKW_GJCgaUmtHW0JMTwGDA",
+  "Reference": "Z8nzFBWmb0S1Y8XloZAPEg/WKW_GJCgaUmtHW0JMTwGDA",
+  "ParentRef": "Z8nzFBWmb0S1Y8XloZAPEg/NmZNgdTJMU6ApeemWiG_ZA",
+  "Created": "2025-08-13T22:27:22.9662421Z",
+  "Updated": "2025-08-13T22:27:22.9662421Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

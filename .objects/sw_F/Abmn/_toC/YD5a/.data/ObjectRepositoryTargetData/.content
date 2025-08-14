@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lU7GbX0DgEKf5MArlLF4oA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="micnt.com.ec/cntapp/guia104/php/guia_cntat.php" CVScreenId="86010be8-4516-4d97-82b7-f5faddab24fe" CvElementArea="959, 649, 74, 37" CvTextArea="973, 660, 48, 16" CvTextArgument="Limpiar" CvType="Button" DesignTimeRectangle="961, 650, 71, 34" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;webctrl idx='2' tag='TABLE' /&gt;&lt;webctrl aaname='Limpiar' tableRow='3' tag='BUTTON' /&gt;" Guid="f021ff83-beeb-4848-b113-8e753f2791e8" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAEsAAAAmCAYAAACMJGZuAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHMSURBVGhD7ZpNioNAEEY9yVzCw8STiMfIOniQgFcQtwGzywEkCFnX+LXdWmoHUyQzOtNV8EDT1T/1qF7FiDReDpUliImsx+NB1+uVqqqisiyDBfXDA3zwGGRhAEm3243u9zu1bRssqB8e4IMLG2TBJBJ8k0MFPuDFxSALFkPvqDnwAS8uBlm4q74JoQMvLlTWCipLgMoSoLIEqCwBKkuAyhLwOVnnlOJDTrVvrKPIYoqzwjv2Fpeckjih/OIZ+zC/Jus/sEln1afEPJvf4p70bH+372MXFpSic87oIDvG95l3lnm3eYbZWDc3d/sKO307Wd1hIYi/D4efCIAsFJdSwddye/FcK8qt27Y15Yd5bkzJqbbjMraTxXMnckBfZF90L2sU0LEQxOdOmey1krvGjmSNnbOUNS+QCfQKcN1oUVk+WaMkd9UC7Cz3bOFF82fPGYKUxfP5WgtZfB3zzubuSpa9AhPsQd/urIytv5g7CjD78DxzLju+G1k/hucaboTKEqCyBPwBWftBZQlQWQJUlgCVJcArS/++X/L073v9MGTJ0w9D9JOjEdQPD/Dh/eQIgQGYRBLuaqigfnjgohBR0zSkvEb0dSRSXoHoGzBa6z2MVDfHAAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;html app='chrome.exe' title=':: Guía Telefónica CNT EP ::' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="de66fef50693fb3ab852e66493c3a4a8.png" xmlns="">0CucBDHnyJUSo3opqgAp4Ow</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PG04urFAqEKNhlgQs7bVQg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="micnt.com.ec/cntapp/guia104/php/guia_cntat.php" CVScreenId="1ab9de75-1e99-4829-825c-86d0d2528685" CvElementArea="413, 451, 292, 36" CvType="InputBox" DesignTimeRectangle="407, 504, 290, 34" DesignTimeScaleFactor="1" ElementType="DropDown" FullSelectorArgument="&lt;webctrl idx='2' tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='SELECT' /&gt;" Guid="bd861810-7d80-444c-b694-8795c6456e1b" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title=':: Guía Telefónica CNT EP ::' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1ab9de75-1e99-4829-825c-86d0d2528685" CvTextArea="412, 489, 71, 13" CvTextArgument="Selecciona" CvType="Text" DesignTimeRectangle="407, 479, 71, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='LABEL' class='lselect' aaname='Provincia: ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Provincia:' /&gt;" Guid="0af7b60e-decc-40f3-83cb-66392ef7e257" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAEsAAAAYCAYAAACyVACzAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAG+SURBVFhH7ZXtjcIwDIZv585QsUQZA3UJlAn4TztA/yDAl8/WTkhic+KE1LxSpCZ2a/txkv4AQ+fzGR6Ph5/tVw2WQA2WQA2WQA2WQCxYSim43W5+tl+xYF0uF5imCZ7Pp1/Zp1iwlmWxu2ueZ7jf7351f2LBMjLAzA4z0MwdtsfBhtUk2FlNDZZIDZZADZZAIljq2EHXoXEYYfK2uhQM+p1B+elH9NkYbFgW1JFm4eANOkWO/gPWZ8WElSs0XZ9OPdp9PYxXbxD5Gjn/1U4albPVYuDGGl8d8zRk7FoK2zourAnGg36hcuxsYtjHBgsJ0ELKvi5efwpWPC/ZXsRAAOjcA19z8DUG8DYf2mzBneU/jgbuoLPHu0Ov6qOaFlLxJeAilWxJjDjHPFijpIGRRBf8qusIvQ7koPnEyRodSXIV31LS5YLiGNzmOb38Nsr1PVirUKcyyW2qFxL0FbAQpODDg1XY+vaPaM95GpwK2yu+X3AM7XP09//bBR91zwYgheSTL/viopy2ppRs5Rh0zoCF6jVz0TG0SekA20g7HPtsyaTJ5X2NnP9qJ43K2TIAVt9cc5woIL9BwrtHBb8FbIHT9tUNjAAAAABJRU5ErkJggg==" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="d148f98df6e83525ad61c37fc9ec9958.png" xmlns="">0uhFDd7AiLUS8m87BMI4beg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
